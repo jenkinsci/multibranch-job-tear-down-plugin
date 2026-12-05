@@ -82,8 +82,8 @@ class JobTearDownListenerTest {
         j.assertBuildStatusSuccess(p.scheduleBuild2(0));
         p.delete();
         assertEquals(1, tearDownJob.getNextBuildNumber());
-        assertEquals(2, customJob.getNextBuildNumber());
         verifyParameters(customJob);
+        assertEquals(2, customJob.getNextBuildNumber());
     }
 
     @Test
